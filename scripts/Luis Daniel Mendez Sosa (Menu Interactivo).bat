@@ -1,4 +1,5 @@
 @echo off
+chcp 65001 >nul
 cls
 
 REM Establecer colores
@@ -16,7 +17,7 @@ echo 5. Ver parrot en vivo
 echo 6. Salir
 echo.
 
-REM Restablecer colores despuÃ©s del menÃº
+REM Restablecer colores después del menú
 color
 
 set /p choice=Selecciona una opcion: 
@@ -35,7 +36,7 @@ goto start
 :suspend
 echo Suspender el sistema...
 timeout 2 >nul
-choice /m "Â¿Deseas continuar suspendiendo? (S/N)"
+choice /m "¿Deseas continuar suspendiendo? (S/N)"
 if "%errorlevel%"=="1" (
     color 0A
     rundll32.exe powrprof.dll,SetSuspendState 0,1,0
@@ -47,7 +48,7 @@ goto start
 :shutdown
 echo Apagar el sistema...
 timeout 2 >nul
-choice /m "Â¿Deseas continuar apagando? (S/N)"
+choice /m "¿Deseas continuar apagando? (S/N)"
 if "%errorlevel%"=="1" (
     color 0B
     shutdown.exe /s /t 0
@@ -59,7 +60,7 @@ goto start
 :restart
 echo Reiniciar el sistema...
 timeout 2 >nul
-choice /m "Â¿Deseas continuar reiniciando? (S/N)"
+choice /m "¿Deseas continuar reiniciando? (S/N)"
 if "%errorlevel%"=="1" (
     color 0C
     shutdown.exe /r /t 0

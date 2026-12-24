@@ -1,36 +1,26 @@
-# âš¡ Windows Automation Suite & Batch CLI Tools
+# Windows Automation Suite
 
-<div align="center">
+<p align="center">
+  <img src="assets/demo.gif" alt="Demo real en consola de Windows Automation Suite" width="100%" />
+</p>
 
-![Batch](https://img.shields.io/badge/Batch_Scripting-Windows_CLI-4D4D4D?style=for-the-badge&logo=windows)
-![Automation](https://img.shields.io/badge/Domain-SysAdmin_Automation-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)
+Colección estructurada de scripts Batch (`.bat`) y utilidades de línea de comandos para automatización y soporte rápido en **Windows** *(codificación UTF-8 con `chcp 65001 >nul`)*.
 
-ColecciÃ³n estructurada de scripts de consola (.bat), menÃºs interactivos y herramientas de automatizaciÃ³n de administraciÃ³n de sistemas para Windows.
+## Contenido de la Suite
 
-<br>
-<a href="https://www.linkedin.com/in/ldmsboy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://peerlist.io/ldmsboy"><img src="https://img.shields.io/badge/Peerlist-00CA51?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist"></a>
-<a href="https://x.com/LuisDaniel38815"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+| Script | Descripción |
+| :--- | :--- |
+| **`scripts/Luis Daniel Mendez Sosa (Menu Interactivo).bat`** | Menú interactivo de consola para gestión de energía (suspender, apagar, reiniciar), apertura rápida de Microsoft Edge y utilidades. |
+| **`scripts/LuisMendezACCalculadoraS10L.bat`** | Calculadora aritmética en línea de comandos (suma, resta, multiplicación y división con validación de cero). |
 
-</div>
+## Uso
 
----
+Ejecuta cualquiera de los scripts desde **Windows Command Prompt (`cmd.exe`)** o **PowerShell**:
 
-## ðŸ› ï¸ Contenido de la Suite
-- **Menu_Interactivo.bat**: MenÃº administrativo interactivo en consola para gestiÃ³n de procesos y red.
-- **Calculadora_Sistemas.bat**: Calculadora de conversiÃ³n de unidades y funciones lÃ³gicas en CMD.
-- **Scripts de AutomatizaciÃ³n**: Tareas programadas y utilidades de mantenimiento de sistema.
-
----
-
-## ðŸš€ Uso
-Ejecutar directamente en **Windows Command Prompt (cmd.exe)** o PowerShell:
-`powershell
-.\Menu_Interactivo.bat
-`
+```powershell
+.\scripts\LuisMendezACCalculadoraS10L.bat
+```
 
 ---
 
-## ðŸ“„ Licencia
-Licencia **MIT**.
+*Proyecto individual de [Luis Daniel Méndez Sosa](https://linkedin.com/in/ldmsboy) · Ingeniero en Ciberseguridad (INTEC).*

@@ -1,36 +1,41 @@
 @echo off
+chcp 65001 >nul
 
 echo === Calculadora ===
 
-REM Solicitar numeros al usuario
-set /p num1=Ingrese el primer nÃºmero: 
-set /p num2=Ingrese el segundo nÃºmero: 
+REM Solicitar números al usuario
+set /p num1=Ingrese el primer número: 
+set /p num2=Ingrese el segundo número: 
 
-REM Mostrar opciones de operaciÃ³n al usuario
-echo Seleccione la operaciÃ³n a realizar:
+REM Mostrar opciones de operación al usuario
+echo Seleccione la operación a realizar:
 echo 1. Suma
 echo 2. Resta
-echo 3. MultiplicaciÃ³n
-echo 4. DivisiÃ³n
+echo 3. Multiplicación
+echo 4. División
 
-REM Solicitar la opciÃ³n al usuario
-set /p opcion=Ingrese el nÃºmero de la operaciÃ³n deseada: 
+REM Solicitar la opción al usuario
+set /p opcion=Ingrese el número de la operación deseada: 
 
-REM Realizar la operaciÃ³n seleccionada por el usuario
-if %opcion% equ 1 (
+REM Realizar la operación seleccionada por el usuario
+if "%opcion%"=="1" (
     set /a resultado=%num1% + %num2%
     echo El resultado de la suma es: %resultado%
-) else if %opcion% equ 2 (
+) else if "%opcion%"=="2" (
     set /a resultado=%num1% - %num2%
     echo El resultado de la resta es: %resultado%
-) else if %opcion% equ 3 (
+) else if "%opcion%"=="3" (
     set /a resultado=%num1% * %num2%
-    echo El resultado de la multiplicaciÃ³n es: %resultado%
-) else if %opcion% equ 4 (
-    set /a resultado=%num1% / %num2%
-    echo El resultado de la divisiÃ³n es: %resultado%
+    echo El resultado de la multiplicación es: %resultado%
+) else if "%opcion%"=="4" (
+    if "%num2%"=="0" (
+        echo Error: no se puede dividir entre cero.
+    ) else (
+        set /a resultado=%num1% / %num2%
+        echo El resultado de la división es: %resultado%
+    )
 ) else (
-    echo OpciÃ³n invÃ¡lida.
+    echo Opción inválida.
 )
 
 pause
